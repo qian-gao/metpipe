@@ -17,15 +17,9 @@ The package is designed for researchers who need a consistent pipeline across st
 
 ## Package organization
 
-- Reusable data-processing functions are provided as package API in `R/`.
 - End-to-end pipeline entry scripts are distributed in `inst/scripts/`.
 - Workflow templates and reports are in `inst/scripts/*.qmd`.
 
-The package is designed so users can either call API functions directly, or run the scripted workflow process.
-
-## Source
-
-The package source is available on GitHub at [qian-gao/metpipe](https://github.com/qian-gao/metpipe).
 
 ## Installation
 
@@ -33,7 +27,7 @@ The package source is available on GitHub at [qian-gao/metpipe](https://github.c
 
 ```r
 install.packages("remotes")
-remotes::install_github("qian-gao/metpipe")
+remotes::install_github("qian-gao.github.io/metpipe")
 ```
 ### From Docker
 
@@ -58,11 +52,11 @@ system2("Rscript", c(
 ))
 ```
 
-Optional arguments include `--workflow`, `--mzmine`, `--temp`, `--yaml`, and `--qc`.
+Optional arguments include `--config`, `--meta` and `--qc`.
 
 ### Docker mode
 
-Execute a workflow script directly using qiangao/metpipe:1.1 or mpcbmr/metpipe:1.1 image:
+Execute a workflow script directly:
 
 - Prepare the parameter file config.yml:
 
